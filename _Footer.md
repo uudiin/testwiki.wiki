@@ -1,5 +1,7 @@
 footer
 
 Happiness is a butterfly, which when pursued,
+
 is always just beyond your grasp, but which,
+
 if you will sit down quietly, may alight upon you.
